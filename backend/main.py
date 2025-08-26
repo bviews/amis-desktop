@@ -2,13 +2,13 @@ from starlette.responses import RedirectResponse
 from fastapi import FastAPI
 from sqlmodel import SQLModel
 
-from core.globals import site
-from core.settings import settings
+from .core.globals import site
+from .core.settings import settings
 
 app = FastAPI(debug=settings.debug)
 
 # 安装应用
-from apps import demo
+from .apps import demo
 demo.setup(app.router,site)
 
 # 挂载后台管理系统

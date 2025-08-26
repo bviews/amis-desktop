@@ -66,3 +66,4 @@ uvicorn==0.30.6
 pandas==2.2.3
 pyarrow==18.1.0
 pillow_heif==0.22.0
+pywebview==6.0
