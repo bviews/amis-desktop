@@ -29,3 +29,6 @@ claude_*.json
 claude_*.log
 .anthropic/
 CLAUDE.local.md
+
+# dist
+dist/
