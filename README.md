@@ -78,4 +78,4 @@ py -3 scripts/build_desktop.py `
 ## 注意事项
 - 初次运行会初始化数据库表（`backend/main.py` 的 startup 钩子）
 - 如需打开开发者工具，将 `webview.start(debug=False)` 临时改为 `True`
-- fastapi 前端资源目前仍在线加载（未启用离线包），后续可接入 fastapi-amis-admin-offline
+- fastapi 前端资源已本地化（包含 amis@6.8.0 的 sdk/js/css、`thirds/` 依赖、Vue、History、Font Awesome 字体、Monaco 等），均存放于 `backend/static/` 并通过 `/static` 提供；无需联网即可正常使用
